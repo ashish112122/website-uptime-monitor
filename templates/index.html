@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uptime Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Website Uptime Monitor</h1>
+
+        <div class="check-box">
+            <input type="text" id="urlInput" placeholder="Enter website URL (e.g. google.com)" />
+            <button id="checkBtn" onclick="checkSite()">Check Status</button>
+        </div>
+
+        <div id="result" class="result hidden"></div>
+
+        <div class="options-row">
+            <label>
+                <input type="checkbox" id="autoRefresh" onchange="toggleAutoRefresh()" />
+                Auto refresh every 10 seconds
+            </label>
+        </div>
+
+        <div class="section">
+            <h2>Tracked URLs</h2>
+            <div id="urlList"></div>
+        </div>
+
+        <div class="section">
+            <h2>Check History</h2>
+            <div id="historyTable"></div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
