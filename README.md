@@ -8,7 +8,7 @@ A simple tool to check if a website is up or down. Built with Flask and SQLite.
 - Shows response time in milliseconds
 - Keeps history of last 10 checks per URL
 - Shows uptime percentage based on recent checks
-- Auto refresh every 10 seconds (optional)
+- Auto refresh every 10 seconds 
 - Track multiple URLs from the same dashboard
 
 ## How to run
@@ -28,5 +28,5 @@ A simple tool to check if a website is up or down. Built with Flask and SQLite.
 ## Tech used
 
 - Python / Flask
-- SQLite (via built in sqlite3 module)
+- SQLite 
 - Vanilla JS for the frontend
