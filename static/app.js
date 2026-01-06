@@ -38,7 +38,7 @@ async function checkSite() {
         loadTrackedUrls();
 
     } catch (err) {
-        showResult("error", "Could not reach the server");
+        showResult("error", "Could not reach the server. Make sure Flask is running.");
     }
 
     document.getElementById("checkBtn").textContent = "Check Status";
